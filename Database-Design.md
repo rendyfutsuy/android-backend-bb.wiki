@@ -46,15 +46,26 @@ deleted_at        | datetime            |                               |
 **Name**             | **type**                |       **desc**                  |
 id                | increment  (BigInt) |                               |
 
-
-## 5. Verse
+## 5. Scripture
 |   |   |   |
 |---|---|---|
 **Name**             | **type**                |       **desc**                  |
 id                | increment  (BigInt) |                               |
+name                | increment  (BigInt) |                               |
+testament_id            | BigInt                 |                               |
+
+## 6. Verse
+|   |   |   |
+|---|---|---|
+**Name**             | **type**                |       **desc**                  |
+id                | increment  (BigInt) |                               |
+verse_number            | int                 |                               |
+clause            | int                 |                               |
+scripture_id            | BigInt                 |                               |
+contents            | LongText                 |                               |
 
 
-## 6. VerseLog
+## 7. VerseLog
 |   |   |   |
 |---|---|---|
 **Name**             | **type**                |       **desc**                  |
@@ -63,9 +74,13 @@ verse_id          | BigInt              |                               |
 user_id           | BigInt              |                               |
 note              | text                |                               |
 
-## 7. Activity
+## 8. Activity
 |   |   |   |
 |---|---|---|
 **Name**             | **type**                |       **desc**                  |
 id                | increment  (BigInt) |                               |
+details          | array              |                               |
+user_id           | BigInt              |                               |
+activity_code              | int                |                               |
+type              | int                |                               |
 
