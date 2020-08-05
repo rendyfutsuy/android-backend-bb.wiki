@@ -45,6 +45,7 @@ deleted_at        | datetime            |                               |
 |---|---|---|
 **Name**             | **type**                |       **desc**                  |
 id                | increment  (BigInt) |                               |
+name                | increment  (BigInt) |                               |
 
 ## 5. Scripture
 |   |   |   |
