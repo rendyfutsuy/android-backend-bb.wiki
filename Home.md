@@ -8,9 +8,10 @@ Untuk dipakai saat akan menampilkan activity home. cara penggunaan sebagai berik
 
 ## 2. Header
 API
-|   |   |   |   |   |   |
-|---|---|---|---|---|---|
+|   |   |   |   |
+|---|---|---|---|
 |**Parameter**	| **Mandotary**| **Value**| **Description**| 
-
+| Accept| Y| application/json|
+| Authorization| Y| Bearer + (Token)|
 
 ## 3. Responses
