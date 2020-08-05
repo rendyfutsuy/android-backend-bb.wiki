@@ -1,5 +1,5 @@
-|   |   |
-|---|---|
+|   |   |   |
+|---|---|---|
 Name              | type                |       desc                    |
 id                | increment  (BigInt) |                               |
 email             | string              |                               |
@@ -17,8 +17,8 @@ meta              | array               | data seperti, nama lengkap,   |
 
 
 `user_reset_phones` table
-|   |   |
-|---|---|
+|   |   |   |
+|---|---|---|
 Name              | type                |       desc                    |
 id                | increment  (BigInt) |                               |
 user_id           | BigInt              |                               |
@@ -30,8 +30,8 @@ deleted_at        | datetime            |                               |
 
 
 `user_reset_emails` table
-|   |   |
-|---|---|
+|   |   |   |
+|---|---|---|
 Name              | type                |       desc                    |
 id                | increment  (BigInt) |                               |
 user_id           | BigInt              |                               |
