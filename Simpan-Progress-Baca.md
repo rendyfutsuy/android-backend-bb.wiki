@@ -1,0 +1,41 @@
+Untuk dipakai saat akan menampilkan activity home. cara penggunaan sebagai berikut.
+
+## 1. Base URL
+|   |   |
+|---|---|
+|**Method**	| POST| 
+|**Web Url**	| `{base_url}/api/v1/save/progress`| 
+
+## 2. Header
+### API
+|   |   |   |   |
+|---|---|---|---|
+|**Parameter**	| **Mandotary**| **Value**| **Description**| 
+| Accept| Y| application/json|
+| Authorization| Y| Bearer + (Token)|
+
+### Body
+|   |   |   |   |
+|---|---|---|---|
+|**Parameter**	| **Mandotary**| **Type**| **Description**| 
+| scripture_ids| Y| array<int>|
+| clause_ids| Y| array<int>|
+| verse_ids| Y| array<int>|
+
+## 3. Responses
+### 3.1 Success
+Code: **200**
+#### parameters
+```
+{
+    "scripture_ids": [65],
+    “clause_ids”: [1]
+    “verse_ids”: [1,2,3,4,5]
+}
+```
+#### result
+```
+{
+    "messages": "Hapalan telah tersimpan",
+}
+```
