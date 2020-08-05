@@ -23,7 +23,7 @@ Untuk dipakai saat akan menampilkan activity home. cara penggunaan sebagai berik
 | verse_ids| Y| array<int>|
 
 ## 3. Responses
-### 3.1 Success
+### 3.1 Success per-Verse
 Code: **200**
 #### parameters
 ```
@@ -42,6 +42,44 @@ Code: **200**
            ],
          ],
        ]
+     ],
+}
+```
+#### result
+```
+{
+    "messages": "Hapalan telah tersimpan",
+}
+```
+
+### 3.1 Success per-Clause
+Code: **200**
+#### parameters
+```
+{
+    "scriptures": [
+       65: [
+         “clauses”: [
+           1,
+         ],
+       ]
+     ],
+}
+```
+#### result
+```
+{
+    "messages": "Hapalan telah tersimpan",
+}
+```
+
+### 3.1 Success per-Scriptures
+Code: **200**
+#### parameters
+```
+{
+    "scriptures": [
+       65,
      ],
 }
 ```
