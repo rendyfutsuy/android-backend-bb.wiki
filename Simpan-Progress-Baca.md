@@ -28,9 +28,21 @@ Code: **200**
 #### parameters
 ```
 {
-    "scripture_ids": [65],
-    “clause_ids”: [1]
-    “verse_ids”: [1,2,3,4,5]
+    "scriptures": [
+       65: [
+         “clauses”: [
+           1: [
+            “verses”: [
+                1,
+                2,
+                3,
+                4,
+                5
+             ],
+           ],
+         ],
+       ]
+     ],
 }
 ```
 #### result
