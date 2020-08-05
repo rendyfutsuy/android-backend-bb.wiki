@@ -59,7 +59,9 @@ id                | increment  (BigInt) |                               |
 |---|---|---|
 **Name**             | **type**                |       **desc**                  |
 id                | increment  (BigInt) |                               |
-
+verse_id          | BigInt              |                               |
+user_id           | BigInt              |                               |
+note              | text                |                               |
 
 ## 7. Activity
 |   |   |   |
