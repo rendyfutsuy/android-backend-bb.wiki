@@ -39,3 +39,9 @@ email             | string              |                               |
 activation_code   | string              |                               |
 expires_at        | datetime            |                               |
 deleted_at        | datetime            |                               |
+
+## 4. Testament
+
+## 5. Verse
+
+## 6. Activity
