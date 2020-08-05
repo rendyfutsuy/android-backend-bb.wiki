@@ -29,11 +29,11 @@ Code: **200**
 ```
 {
     "scriptures": [
-       65: [
+       65: [ // id scripture di database
          “clauses”: [
            1: [
             “verses”: [
-                1,
+                1, // id verse di database
                 2,
                 3,
                 4,
