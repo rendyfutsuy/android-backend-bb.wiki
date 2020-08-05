@@ -13,7 +13,7 @@ activation_code   | string              |                               |
 email_verified_at | datetime            |                               |
 banned_at         | datetime            |                               |
 deleted_at        | datetime            |                               |
-meta              | array               | data seperti, nama lengkap,   tanggal lahir, foto profil dan nomor telepon.            |
+meta              | array               | data seperti, nama lengkap,   tanggal lahir dan nomor telepon.            |
 
 
 ## 2. PhoneReset
@@ -44,13 +44,26 @@ deleted_at        | datetime            |                               |
 |   |   |   |
 |---|---|---|
 **Name**             | **type**                |       **desc**                  |
+id                | increment  (BigInt) |                               |
+
 
 ## 5. Verse
 |   |   |   |
 |---|---|---|
 **Name**             | **type**                |       **desc**                  |
+id                | increment  (BigInt) |                               |
 
-## 6. Activity
+
+## 6. VerseLog
 |   |   |   |
 |---|---|---|
 **Name**             | **type**                |       **desc**                  |
+id                | increment  (BigInt) |                               |
+
+
+## 7. Activity
+|   |   |   |
+|---|---|---|
+**Name**             | **type**                |       **desc**                  |
+id                | increment  (BigInt) |                               |
+
